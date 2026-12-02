@@ -1,0 +1,170 @@
+{
+    "lesson": 14,
+    "task": 17,
+    "title": "Performance: Bulk Insert",
+    "started_at": "2026-12-02T22:46:30.914765+01:00",
+    "finished_at": "2026-12-02T22:50:10.560999+01:00",
+    "environment": {
+        "python": "3.12.3",
+        "system": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "sqlalchemy": "2.1.9",
+        "pandas": "3.0.6",
+        "numpy": "2.5.4",
+        "sqlite": "3.45.1",
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "page_size": 4096
+    },
+    "configuration": {
+        "product_count": 10000,
+        "method_count": 3,
+        "repeats": 3,
+        "random_seed": 42,
+        "pandas_chunk_size": 200,
+        "dataset_checksum": "47887c46e0143a1c0fd0a62be08241b95de71a87554266f8e9fd4fc3b95bb0c6"
+    },
+    "dataset_statistics": {
+        "product_count": 10000,
+        "category_count": 10,
+        "unique_names": 10000,
+        "missing_values": 0,
+        "min_price": 4.14,
+        "max_price": 9999.77,
+        "mean_price": 4966.532649,
+        "median_price": 4988.975,
+        "total_price": 49665326.49,
+        "memory_bytes": 443767,
+        "category_distribution": {
+            "AGD": 1022,
+            "Dom i ogrod": 959,
+            "Elektronika": 979,
+            "Komputery": 1043,
+            "Kosmetyki": 982,
+            "Ksiazki": 956,
+            "Obuwie": 1046,
+            "Odziez": 971,
+            "Sport": 1031,
+            "Zabawki": 1011
+        }
+    },
+    "measurements": [
+        {
+            "data_verified": true,
+            "dataset_checksum": "47887c46e0143a1c0fd0a62be08241b95de71a87554266f8e9fd4fc3b95bb0c6",
+            "method_id": 1,
+            "method_name": "add() + commit per row",
+            "repetition": 1,
+            "product_count": 10000,
+            "inserted_count": 10000,
+            "elapsed_seconds": 76.58207308594137,
+            "records_per_second": 130.57886261159152
+        },
+        {
+            "data_verified": true,
+            "dataset_checksum": "47887c46e0143a1c0fd0a62be08241b95de71a87554266f8e9fd4fc3b95bb0c6",
+            "method_id": 2,
+            "method_name": "add_all() + single commit",
+            "repetition": 1,
+            "product_count": 10000,
+            "inserted_count": 10000,
+            "elapsed_seconds": 0.478220246033743,
+            "records_per_second": 20910.867080467364
+        },
+        {
+            "data_verified": true,
+            "dataset_checksum": "47887c46e0143a1c0fd0a62be08241b95de71a87554266f8e9fd4fc3b95bb0c6",
+            "method_id": 3,
+            "method_name": "Pandas to_sql(multi)",
+            "repetition": 1,
+            "product_count": 10000,
+            "inserted_count": 10000,
+            "elapsed_seconds": 0.3612880581058562,
+            "records_per_second": 27678.744911823334
+        },
+        {
+            "data_verified": true,
+            "dataset_checksum": "47887c46e0143a1c0fd0a62be08241b95de71a87554266f8e9fd4fc3b95bb0c6",
+            "method_id": 2,
+            "method_name": "add_all() + single commit",
+            "repetition": 2,
+            "product_count": 10000,
+            "inserted_count": 10000,
+            "elapsed_seconds": 0.4924924001097679,
+            "records_per_second": 20304.881857610748
+        },
+        {
+            "data_verified": true,
+            "dataset_checksum": "47887c46e0143a1c0fd0a62be08241b95de71a87554266f8e9fd4fc3b95bb0c6",
+            "method_id": 3,
+            "method_name": "Pandas to_sql(multi)",
+            "repetition": 2,
+            "product_count": 10000,
+            "inserted_count": 10000,
+            "elapsed_seconds": 0.3611725599039346,
+            "records_per_second": 27687.596207917402
+        },
+        {
+            "data_verified": true,
+            "dataset_checksum": "47887c46e0143a1c0fd0a62be08241b95de71a87554266f8e9fd4fc3b95bb0c6",
+            "method_id": 1,
+            "method_name": "add() + commit per row",
+            "repetition": 2,
+            "product_count": 10000,
+            "inserted_count": 10000,
+            "elapsed_seconds": 72.43087667180225,
+            "records_per_second": 138.0626669108515
+        },
+        {
+            "data_verified": true,
+            "dataset_checksum": "47887c46e0143a1c0fd0a62be08241b95de71a87554266f8e9fd4fc3b95bb0c6",
+            "method_id": 3,
+            "method_name": "Pandas to_sql(multi)",
+            "repetition": 3,
+            "product_count": 10000,
+            "inserted_count": 10000,
+            "elapsed_seconds": 0.36293020006269217,
+            "records_per_second": 27553.507529196002
+        },
+        {
+            "data_verified": true,
+            "dataset_checksum": "47887c46e0143a1c0fd0a62be08241b95de71a87554266f8e9fd4fc3b95bb0c6",
+            "method_id": 1,
+            "method_name": "add() + commit per row",
+            "repetition": 3,
+            "product_count": 10000,
+            "inserted_count": 10000,
+            "elapsed_seconds": 66.41897708596662,
+            "records_per_second": 150.55937984496387
+        },
+        {
+            "data_verified": true,
+            "dataset_checksum": "47887c46e0143a1c0fd0a62be08241b95de71a87554266f8e9fd4fc3b95bb0c6",
+            "method_id": 2,
+            "method_name": "add_all() + single commit",
+            "repetition": 3,
+            "product_count": 10000,
+            "inserted_count": 10000,
+            "elapsed_seconds": 0.5165057531557977,
+            "records_per_second": 19360.868565163146
+        }
+    ],
+    "verification": {
+        "Dziewiec pomiarow": true,
+        "Kazda metoda trzy razy": true,
+        "Poprawna kolejnosc pomiarow": true,
+        "Kazdy pomiar zapisuje 10000 produktow": true,
+        "Lacznie zapisano 90000 produktow": true,
+        "Wszystkie czasy dodatnie": true,
+        "Wszystkie czasy skonczone": true,
+        "Wszystkie dane zweryfikowane": true,
+        "Wszystkie SHA256 identyczne": true,
+        "Wszystkie SHA256 zgodne ze zrodlem": true,
+        "Poprawna wydajnosc rekordy/s": true,
+        "Dataset zrodlowy niezmieniony": true,
+        "Tabela zawiera 10000 produktow": true,
+        "Koncowy dataset identyczny": true,
+        "Integralnosc bazy danych": true
+    },
+    "wall_elapsed_seconds": 219.6460454869084,
+    "total_insert_seconds": 218.00453606108204
+}
